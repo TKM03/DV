@@ -1,0 +1,472 @@
+
+  Obs   Timestamp  gender      age            state   monthly_income              subscription_reason  subscription_plan                 payment         device  pref_time      watch_duration          fav_genre      movie_recom  rating  netflix_recom        feedback
+-----  ----------  ------  -------  ---------------  ---------------  -------------------------------  -----------------  ----------------------  -------------  ---------  ------------------  -----------------  ---------------  ------  -------------  --------------
+    1  2024-01-05  Female  18 - 25  Selangor         RM1000 - RM2999  Have a wide variety of shows     Premium            Credit and Debit Cards  PCs & Laptops  Weekends   1 to 3 hours        Action, Comedy     Extraction 2     5       5              Great service
+    2  2024-01-06  Male    26 - 33  Johor            RM3000 - RM4999  Affordable pricing               Basic              E-Wallet                Smartphone     Weekdays   4 to 6 hours        Drama, Thriller    Stranger Things  4       4              Good selection
+    3  2024-01-07  Female  18 - 25  Selangor                          Good recommendation system       Premium            Credit and Debit Cards  Smart TV       Weekends   8 to 10 hours       Horror, Thriller   Wednesday        5       5              Love it
+    4  2024-01-08  Male    34 - 41  Penang           RM5000 - RM6999  Have a wide variety of shows     Standard           Online Banking          Smartphone     Weekdays   1 to 3 hours        Comedy, Romance    Extraction 2     3       3              OK
+    5  2024-01-09          26 - 33  Negeri Sembilan  RM3000 - RM4999  Affordable pricing               Premium            Credit and Debit Cards  PCs & Laptops  Weekends   More than 10 hours  Action, Adventure  Money Heist      5       4              Excellent
+    6  2024-01-10  Female  42 - 49  Kuala Lumpur     RM7000 - RM8999  Good recommendation system       Premium            E-Wallet                Smart TV       Weekdays   4 to 6 hours        Documentary        Our Planet       4       5              Very good
+    7  2024-01-11  Male    18 - 25  Johor            RM1000 - RM2999  Have a wide variety of shows     Basic              Credit and Debit Cards  Smartphone     Weekends   1 to 3 hours        Comedy, Action     Extraction 2     3       3              Fine
+    8  2024-01-12  Female  26 - 33  Selangor         RM3000 - RM4999                                   Standard           Online Banking          PCs & Laptops  Weekdays   8 to 10 hours       Drama, Romance     The Crown        4       4              Nice
+    9  2024-01-13  Male    34 - 41  Penang           RM5000 - RM6999  Good recommendation system       Premium            Credit and Debit Cards  Smart TV       Weekends   4 to 6 hours        Thriller, Horror   Wednesday        5       5              Great
+   10  2024-01-14  Female  18 - 25  Kuala Lumpur     RM1000 - RM2999  Affordable pricing               Basic              E-Wallet                Smartphone     Weekdays   1 to 3 hours        Action, Comedy     Extraction 2     4       4              Good
+   11  2024-01-15  Male    26 - 33  Negeri Sembilan  RM3000 - RM4999  Have a wide variety of shows     Premium            Credit and Debit Cards  PCs & Laptops  Weekends   8 to 10 hours       Drama              Money Heist      5       5              Excellent
+   12  2024-01-16  Female  34 - 41  Johor            RM5000 - RM6999  Good recommendation system       Standard           Online Banking          Smart TV       Weekdays   4 to 6 hours        Comedy, Romance    The Crown        3       3              OK
+   13  2024-01-17  Male    42 - 49  Selangor         RM7000 - RM8999  Affordable pricing               Premium            Credit and Debit Cards  Smartphone     Weekends   1 to 3 hours        Action, Thriller   Extraction 2     4       5              Very good
+   14  2024-01-18  Female  18 - 25  Penang           RM1000 - RM2999  Have a wide variety of shows     Basic              E-Wallet                PCs & Laptops  Weekdays   8 to 10 hours       Horror             Wednesday        5       4              Great
+   15  2024-01-19  Male    26 - 33  Kuala Lumpur     RM3000 - RM4999  Good recommendation system       Standard           Online Banking          Smart TV       Weekends   4 to 6 hours        Drama, Thriller    Money Heist      4       4              Good
+   16  2024-01-20  Female  34 - 41  Negeri Sembilan  RM5000 - RM6999  Affordable,  Good video quality  Premium            Credit and Debit Cards  Smartphone     Weekdays   1 to 3 hours        Comedy             Our Planet       5       5              Excellent
+   17  2024-01-21  Male    18 - 25  Johor            RM1000 - RM2999                                   Basic              E-Wallet                PCs & Laptops  Weekends   More than 10 hours  Action, Adventure  Extraction 2     3       3              Fine
+   18  2024-01-22  Female  26 - 33  Selangor         RM3000 - RM4999  Have a wide variety of shows     Standard           Online Banking          Smart TV       Weekdays   4 to 6 hours        Romance, Drama     The Crown        4       4              Nice
+   19  2024-01-23  Male    34 - 41  Penang           RM5000 - RM6999  Good recommendation system       Premium            Credit and Debit Cards  Smartphone     Weekends   8 to 10 hours       Thriller           Money Heist      5       5              Love it
+   20  2024-01-24  Female  42 - 49  Kuala Lumpur     RM7000 - RM8999  Affordable,  Good video quality  Standard           E-Wallet                PCs & Laptops  Weekdays   1 to 3 hours        Comedy, Action     Wednesday        4       4              Good
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: data
+Observations:  20
+Variables:     16
+
+Variables (in alphabetical order):
+
+  #  Variable             Type    Len  Format  Label
+---  -------------------  ----  -----  ------  -----
+  1  age                  Char     10          
+  2  device               Char     20          
+  3  fav_genre            Char     40          
+  4  feedback             Char     40          
+  5  gender               Char     10          
+  6  monthly_income       Char     30          
+  7  movie_recom          Char     60          
+  8  netflix_recom        Char      2          
+  9  payment              Char     60          
+ 10  pref_time            Char     10          
+ 11  rating               Char      2          
+ 12  state                Char     20          
+ 13  subscription_plan    Char     10          
+ 14  subscription_reason  Char     40          
+ 15  Timestamp            Char     20          
+ 16  watch_duration       Char     20          
+
+-------------------------------------------------------------------------------
+
+
+  Obs  gender      age            state   monthly_income              subscription_reason  subscription_plan                 payment         device  pref_time      watch_duration          fav_genre      movie_recom  rating  netflix_recom
+-----  ------  -------  ---------------  ---------------  -------------------------------  -----------------  ----------------------  -------------  ---------  ------------------  -----------------  ---------------  ------  -------------
+    1  Female  18 - 25  Selangor         RM1000 - RM2999  Have a wide variety of shows     Premium            Credit and Debit Cards  PCs & Laptops  Weekends   1 to 3 hours        Action, Comedy     Extraction 2     5       5
+    2  Male    26 - 33  Johor            RM3000 - RM4999  Affordable pricing               Basic              E-Wallet                Smartphone     Weekdays   4 to 6 hours        Drama, Thriller    Stranger Things  4       4
+    3  Female  18 - 25  Selangor                          Good recommendation system       Premium            Credit and Debit Cards  Smart TV       Weekends   8 to 10 hours       Horror, Thriller   Wednesday        5       5
+    4  Male    34 - 41  Penang           RM5000 - RM6999  Have a wide variety of shows     Standard           Online Banking          Smartphone     Weekdays   1 to 3 hours        Comedy, Romance    Extraction 2     3       3
+    5          26 - 33  Negeri Sembilan  RM3000 - RM4999  Affordable pricing               Premium            Credit and Debit Cards  PCs & Laptops  Weekends   More than 10 hours  Action, Adventure  Money Heist      5       4
+    6  Female  42 - 49  Kuala Lumpur     RM7000 - RM8999  Good recommendation system       Premium            E-Wallet                Smart TV       Weekdays   4 to 6 hours        Documentary        Our Planet       4       5
+    7  Male    18 - 25  Johor            RM1000 - RM2999  Have a wide variety of shows     Basic              Credit and Debit Cards  Smartphone     Weekends   1 to 3 hours        Comedy, Action     Extraction 2     3       3
+    8  Female  26 - 33  Selangor         RM3000 - RM4999                                   Standard           Online Banking          PCs & Laptops  Weekdays   8 to 10 hours       Drama, Romance     The Crown        4       4
+    9  Male    34 - 41  Penang           RM5000 - RM6999  Good recommendation system       Premium            Credit and Debit Cards  Smart TV       Weekends   4 to 6 hours        Thriller, Horror   Wednesday        5       5
+   10  Female  18 - 25  Kuala Lumpur     RM1000 - RM2999  Affordable pricing               Basic              E-Wallet                Smartphone     Weekdays   1 to 3 hours        Action, Comedy     Extraction 2     4       4
+   11  Male    26 - 33  Negeri Sembilan  RM3000 - RM4999  Have a wide variety of shows     Premium            Credit and Debit Cards  PCs & Laptops  Weekends   8 to 10 hours       Drama              Money Heist      5       5
+   12  Female  34 - 41  Johor            RM5000 - RM6999  Good recommendation system       Standard           Online Banking          Smart TV       Weekdays   4 to 6 hours        Comedy, Romance    The Crown        3       3
+   13  Male    42 - 49  Selangor         RM7000 - RM8999  Affordable pricing               Premium            Credit and Debit Cards  Smartphone     Weekends   1 to 3 hours        Action, Thriller   Extraction 2     4       5
+   14  Female  18 - 25  Penang           RM1000 - RM2999  Have a wide variety of shows     Basic              E-Wallet                PCs & Laptops  Weekdays   8 to 10 hours       Horror             Wednesday        5       4
+   15  Male    26 - 33  Kuala Lumpur     RM3000 - RM4999  Good recommendation system       Standard           Online Banking          Smart TV       Weekends   4 to 6 hours        Drama, Thriller    Money Heist      4       4
+   16  Female  34 - 41  Negeri Sembilan  RM5000 - RM6999  Affordable,  Good video quality  Premium            Credit and Debit Cards  Smartphone     Weekdays   1 to 3 hours        Comedy             Our Planet       5       5
+   17  Male    18 - 25  Johor            RM1000 - RM2999                                   Basic              E-Wallet                PCs & Laptops  Weekends   More than 10 hours  Action, Adventure  Extraction 2     3       3
+   18  Female  26 - 33  Selangor         RM3000 - RM4999  Have a wide variety of shows     Standard           Online Banking          Smart TV       Weekdays   4 to 6 hours        Romance, Drama     The Crown        4       4
+   19  Male    34 - 41  Penang           RM5000 - RM6999  Good recommendation system       Premium            Credit and Debit Cards  Smartphone     Weekends   8 to 10 hours       Thriller           Money Heist      5       5
+   20  Female  42 - 49  Kuala Lumpur     RM7000 - RM8999  Affordable,  Good video quality  Standard           E-Wallet                PCs & Laptops  Weekdays   1 to 3 hours        Comedy, Action     Wednesday        4       4
+
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+gender    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+Female           10     52.63           10        52.63
+Male              9     47.37           19       100.00
+
+                                     Cumulative    Cumulative
+age        Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+18 - 25            6     30.00            6        30.00
+26 - 33            6     30.00           12        60.00
+34 - 41            5     25.00           17        85.00
+42 - 49            3     15.00           20       100.00
+
+                                             Cumulative    Cumulative
+state              Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+Johor                      4     20.00            4        20.00
+Kuala Lumpur               4     20.00            8        40.00
+Negeri Sembilan            3     15.00           11        55.00
+Penang                     4     20.00           15        75.00
+Selangor                   5     25.00           20       100.00
+
+                                             Cumulative    Cumulative
+monthly_income     Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+RM1000 - RM2999            5     26.32            5        26.32
+RM3000 - RM4999            6     31.58           11        57.89
+RM5000 - RM6999            5     26.32           16        84.21
+RM7000 - RM8999            3     15.79           19       100.00
+
+                                                             Cumulative    Cumulative
+subscription_reason                Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------------------
+Affordable pricing                         4     22.22            4        22.22
+Affordable,  Good video quality            2     11.11            6        33.33
+Good recommendation system                 6     33.33           12        66.67
+Have a wide variety of shows               6     33.33           18       100.00
+
+                                               Cumulative    Cumulative
+subscription_plan    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------
+Basic                        5     25.00            5        25.00
+Premium                      9     45.00           14        70.00
+Standard                     6     30.00           20       100.00
+
+                                                    Cumulative    Cumulative
+payment                   Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------------
+Credit and Debit Cards            9     45.00            9        45.00
+E-Wallet                          6     30.00           15        75.00
+Online Banking                    5     25.00           20       100.00
+
+                                           Cumulative    Cumulative
+device           Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+PCs & Laptops            7     35.00            7        35.00
+Smart TV                 6     30.00           13        65.00
+Smartphone               7     35.00           20       100.00
+
+                                       Cumulative    Cumulative
+pref_time    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+Weekdays            10     50.00           10        50.00
+Weekends            10     50.00           20       100.00
+
+                                                Cumulative    Cumulative
+watch_duration        Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------
+1 to 3 hours                  7     35.00            7        35.00
+4 to 6 hours                  6     30.00           13        65.00
+8 to 10 hours                 5     25.00           18        90.00
+More than 10 hours            2     10.00           20       100.00
+
+                                               Cumulative    Cumulative
+fav_genre            Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------
+Action, Adventure            2     10.00            2        10.00
+Action, Comedy               2     10.00            4        20.00
+Action, Thriller             1      5.00            5        25.00
+Comedy                       1      5.00            6        30.00
+Comedy, Action               2     10.00            8        40.00
+Comedy, Romance              2     10.00           10        50.00
+Documentary                  1      5.00           11        55.00
+Drama                        1      5.00           12        60.00
+Drama, Romance               1      5.00           13        65.00
+Drama, Thriller              2     10.00           15        75.00
+Horror                       1      5.00           16        80.00
+Horror, Thriller             1      5.00           17        85.00
+Romance, Drama               1      5.00           18        90.00
+Thriller                     1      5.00           19        95.00
+Thriller, Horror             1      5.00           20       100.00
+
+                                             Cumulative    Cumulative
+movie_recom        Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+Extraction 2               6     30.00            6        30.00
+Money Heist                4     20.00           10        50.00
+Our Planet                 2     10.00           12        60.00
+Stranger Things            1      5.00           13        65.00
+The Crown                  3     15.00           16        80.00
+Wednesday                  4     20.00           20       100.00
+
+                                    Cumulative    Cumulative
+rating    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+3                 4     20.00            4        20.00
+4                 8     40.00           12        60.00
+5                 8     40.00           20       100.00
+
+                                           Cumulative    Cumulative
+netflix_recom    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+3                        4     20.00            4        20.00
+4                        8     40.00           12        60.00
+5                        8     40.00           20       100.00
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+gender    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+Female           10     50.00           10        50.00
+Male             10     50.00           20       100.00
+
+                                     Cumulative    Cumulative
+age        Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+18 - 25            6     30.00            6        30.00
+26 - 33            6     30.00           12        60.00
+34 - 41            5     25.00           17        85.00
+42 - 49            3     15.00           20       100.00
+
+                                             Cumulative    Cumulative
+state              Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+Johor                      4     20.00            4        20.00
+Kuala Lumpur               4     20.00            8        40.00
+Negeri Sembilan            3     15.00           11        55.00
+Penang                     4     20.00           15        75.00
+Selangor                   5     25.00           20       100.00
+
+                                             Cumulative    Cumulative
+monthly_income     Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+RM0                        1      5.00            1         5.00
+RM1000 - RM2999            5     25.00            6        30.00
+RM3000 - RM4999            6     30.00           12        60.00
+RM5000 - RM6999            5     25.00           17        85.00
+RM7000 - RM8999            3     15.00           20       100.00
+
+                                                             Cumulative    Cumulative
+subscription_reason                Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------------------
+Affordable pricing                         4     20.00            4        20.00
+Affordable,  Good video quality            2     10.00            6        30.00
+Good recommendation system                 6     30.00           12        60.00
+Have a wide variety of shows               8     40.00           20       100.00
+
+                                               Cumulative    Cumulative
+subscription_plan    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------
+Basic                        5     25.00            5        25.00
+Premium                      9     45.00           14        70.00
+Standard                     6     30.00           20       100.00
+
+                                                    Cumulative    Cumulative
+payment                   Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------------
+Credit and Debit Cards            9     45.00            9        45.00
+E-Wallet                          6     30.00           15        75.00
+Online Banking                    5     25.00           20       100.00
+
+                                           Cumulative    Cumulative
+device           Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+PCs & Laptops            7     35.00            7        35.00
+Smart TV                 6     30.00           13        65.00
+Smartphone               7     35.00           20       100.00
+
+                                       Cumulative    Cumulative
+pref_time    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+Weekdays            10     50.00           10        50.00
+Weekends            10     50.00           20       100.00
+
+                                                Cumulative    Cumulative
+watch_duration        Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------
+1 to 3 hours                  7     35.00            7        35.00
+4 to 6 hours                  6     30.00           13        65.00
+8 to 10 hours                 5     25.00           18        90.00
+More than 10 hours            2     10.00           20       100.00
+
+                                               Cumulative    Cumulative
+fav_genre            Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------
+Action, Adventure            2     10.00            2        10.00
+Action, Comedy               2     10.00            4        20.00
+Action, Thriller             1      5.00            5        25.00
+Comedy                       1      5.00            6        30.00
+Comedy, Action               2     10.00            8        40.00
+Comedy, Romance              2     10.00           10        50.00
+Documentary                  1      5.00           11        55.00
+Drama                        1      5.00           12        60.00
+Drama, Romance               1      5.00           13        65.00
+Drama, Thriller              2     10.00           15        75.00
+Horror                       1      5.00           16        80.00
+Horror, Thriller             1      5.00           17        85.00
+Romance, Drama               1      5.00           18        90.00
+Thriller                     1      5.00           19        95.00
+Thriller, Horror             1      5.00           20       100.00
+
+                                             Cumulative    Cumulative
+movie_recom        Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+Extraction 2               6     30.00            6        30.00
+Money Heist                4     20.00           10        50.00
+Our Planet                 2     10.00           12        60.00
+Stranger Things            1      5.00           13        65.00
+The Crown                  3     15.00           16        80.00
+Wednesday                  4     20.00           20       100.00
+
+                                    Cumulative    Cumulative
+rating    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+3                 4     20.00            4        20.00
+4                 8     40.00           12        60.00
+5                 8     40.00           20       100.00
+
+                                           Cumulative    Cumulative
+netflix_recom    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+3                        4     20.00            4        20.00
+4                        8     40.00           12        60.00
+5                        8     40.00           20       100.00
+                                                   The FREQ Procedure
+
+Table of monthly_income by subscription_plan
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+monthly_income  |     Basic |   Premium |  Standard |      Total
+----------------+-----------+-----------+-----------+-----------
+RM0             |         0 |         1 |         0 |          1
+                |      0.00 |      5.00 |      0.00 |       5.00
+                |      0.00 |    100.00 |      0.00 |     100.00
+                |      0.00 |     11.11 |      0.00 |       5.00
+----------------+-----------+-----------+-----------+-----------
+RM1000 - RM2999 |         4 |         1 |         0 |          5
+                |     20.00 |      5.00 |      0.00 |      25.00
+                |     80.00 |     20.00 |      0.00 |     100.00
+                |     80.00 |     11.11 |      0.00 |      25.00
+----------------+-----------+-----------+-----------+-----------
+RM3000 - RM4999 |         1 |         2 |         3 |          6
+                |      5.00 |     10.00 |     15.00 |      30.00
+                |     16.67 |     33.33 |     50.00 |     100.00
+                |     20.00 |     22.22 |     50.00 |      30.00
+----------------+-----------+-----------+-----------+-----------
+RM5000 - RM6999 |         0 |         3 |         2 |          5
+                |      0.00 |     15.00 |     10.00 |      25.00
+                |      0.00 |     60.00 |     40.00 |     100.00
+                |      0.00 |     33.33 |     33.33 |      25.00
+----------------+-----------+-----------+-----------+-----------
+RM7000 - RM8999 |         0 |         2 |         1 |          3
+                |      0.00 |     10.00 |      5.00 |      15.00
+                |      0.00 |     66.67 |     33.33 |     100.00
+                |      0.00 |     22.22 |     16.67 |      15.00
+----------------+-----------+-----------+-----------+-----------
+Total           |         5 |         9 |         6 |         20
+
+Statistics for Table of monthly_income by subscription_plan
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                8 13.3556       0.1002
+Likelihood Ratio Chi-Square               8 14.9937       0.0593
+Mantel-Haenszel Chi-Square                1 4.1892       0.0407
+
+Phi Coefficient                      0.8172
+Contingency Coefficient              0.6328
+Cramer's V                           0.5778
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                   The FREQ Procedure
+
+Table of watch_duration by subscription_reason
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+watch_duration     |             Affordable pricing |Affordable,  Good video quality |     Good recommendation system |   Have a wide variety of shows |                           Total
+-------------------+--------------------------------+--------------------------------+--------------------------------+--------------------------------+--------------------------------
+1 to 3 hours       |                              2 |                              2 |                              0 |                              3 |                               7
+                   |                          10.00 |                          10.00 |                           0.00 |                          15.00 |                           35.00
+                   |                          28.57 |                          28.57 |                           0.00 |                          42.86 |                          100.00
+                   |                          50.00 |                         100.00 |                           0.00 |                          37.50 |                           35.00
+-------------------+--------------------------------+--------------------------------+--------------------------------+--------------------------------+--------------------------------
+4 to 6 hours       |                              1 |                              0 |                              4 |                              1 |                               6
+                   |                           5.00 |                           0.00 |                          20.00 |                           5.00 |                           30.00
+                   |                          16.67 |                           0.00 |                          66.67 |                          16.67 |                          100.00
+                   |                          25.00 |                           0.00 |                          66.67 |                          12.50 |                           30.00
+-------------------+--------------------------------+--------------------------------+--------------------------------+--------------------------------+--------------------------------
+8 to 10 hours      |                              0 |                              0 |                              2 |                              3 |                               5
+                   |                           0.00 |                           0.00 |                          10.00 |                          15.00 |                           25.00
+                   |                           0.00 |                           0.00 |                          40.00 |                          60.00 |                          100.00
+                   |                           0.00 |                           0.00 |                          33.33 |                          37.50 |                           25.00
+-------------------+--------------------------------+--------------------------------+--------------------------------+--------------------------------+--------------------------------
+More than 10 hours |                              1 |                              0 |                              0 |                              1 |                               2
+                   |                           5.00 |                           0.00 |                           0.00 |                           5.00 |                           10.00
+                   |                          50.00 |                           0.00 |                           0.00 |                          50.00 |                          100.00
+                   |                          25.00 |                           0.00 |                           0.00 |                          12.50 |                           10.00
+-------------------+--------------------------------+--------------------------------+--------------------------------+--------------------------------+--------------------------------
+Total              |                              4 |                              2 |                              6 |                              8 |                              20
+
+Statistics for Table of watch_duration by subscription_reason
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                9 12.8413       0.1699
+Likelihood Ratio Chi-Square               9 16.1748       0.0633
+Mantel-Haenszel Chi-Square                1 0.6561       0.4179
+
+Phi Coefficient                      0.8013
+Contingency Coefficient              0.6253
+Cramer's V                           0.4626
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+monthly_income   subscription_plan_is_basic
+---------------  --------------------------
+RM1000 - RM2999                           4
+RM3000 - RM4999                           1
+device         watch_duration_more_than_10hours
+-------------  --------------------------------
+PCs & Laptops                                 2
+                           The TTEST Procedure                            
+                         Variable:  netflix_recom                         
+
+watch_duration         N      Mean   Std Dev   Std Err   Minimum   Maximum
+--------------  --------  --------  --------  --------  --------  --------
+1 to 3 hours           7    4.1429    0.8997    0.3401    3.0000    5.0000
+8 to 10 hours          5    4.6000    0.5477    0.2449    4.0000    5.0000
+Diff (1-2)                 -0.4571                                        
+
+watch_duration  Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+--------------  -------------  --------  -------------  ----------------  --------  ----------------
+1 to 3 hours           3.5817    4.1429         4.7040            0.6509    0.8997            1.5817
+8 to 10 hours          4.1644    4.6000         5.0356            0.3758    0.5477            1.1567
+Diff (1-2)            -1.1677   -0.4571         0.2534            0.5974    0.7783            1.1672
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            10     -1.00    0.3394
+Satterthwaite  Unequal         9.9     -1.09    0.3013
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      2.70    0.3558
+
+                   The TTEST Procedure                    
+                 Variable:  netflix_recom                 
+
+       N      Mean   Std Dev   Std Err   Minimum   Maximum
+--------  --------  --------  --------  --------  --------
+       8    4.5000    0.7559    0.2673    3.0000    5.0000
+
+Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+-------------  --------  -------------  ----------------  --------  ----------------
+       4.0679    4.5000         4.9321            0.5572    0.7559            1.2580
+
+       H0: Mean = 0.0       
+
+      DF   t Value  Pr > |t|
+--------  --------  --------
+       7     16.84    <.0001
+
+subscription_reason              average_netflix_recom
+-------------------------------  ---------------------
+Good recommendation system                         4.5
+Affordable,  Good video quality                    4.5
+Affordable pricing                                4.25
+Have a wide variety of shows                     3.875
+

@@ -1,0 +1,72 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA data
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote data (20 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=data
+
+NOTE: PROC PRINT completed: 20 observations printed, 16 variables
+NOTE: PROC CONTENTS data=data
+
+NOTE: PROC CONTENTS completed: 20 observations, 16 variables
+NOTE: DATA clean_data
+
+
+NOTE: Read 20 rows from data.
+NOTE: Wrote clean_data (20 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=clean_data
+
+NOTE: PROC PRINT completed: 20 observations printed, 14 variables
+NOTE: Library MYDATA assigned path=/tmp/work/r_306c0c33acb9499ebb9c1fa13d63ca59/work/e5990b03-917d-46b3-95bf-a8d084b63955.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA newdata
+
+
+NOTE: Read 20 rows from clean_data.
+NOTE: Wrote newdata (20 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Library MYDATA assigned path=/tmp/work/r_306c0c33acb9499ebb9c1fa13d63ca59/work/e5990b03-917d-46b3-95bf-a8d084b63955.
+NOTE: DATA mydata.netflix
+
+
+NOTE: Read 20 rows from newdata.
+NOTE: Wrote mydata.netflix (20 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC TTEST data=mydata.netflix
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: PROC TTEST data=mydata.netflix
+
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+

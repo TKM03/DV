@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T15:20:00Z",
+  "_captured_run_id": "r_cdc2c6323b184e558bbaaea6680bf86f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 14 rows from DATALINES.",
+    "NOTE: Wrote data (14 rows, 16 columns).",
+    "NOTE: PROC CONTENTS completed: 14 observations, 16 variables",
+    "NOTE: Wrote newdata (14 rows, 14 columns).",
+    "NOTE: Wrote mydata.netflix (14 rows, 14 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
