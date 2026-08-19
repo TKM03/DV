@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_netflix_clean_impute",
+  "source_file": "Assignment (1).sas",
+  "source_blob_sha": "e95175e6b5a79db5a40d34f8fdde2ab75fc77a6b",
+  "source_commit": "d468a58ac22fb96e0ad44901854b77524058f049",
+  "notes": "Shorter draft: import, drop cols, missing-value imputation, write to a clean library -- no downstream analysis PROCs (distinct coverage from t001, which is the full analysis script). Original PROC IMPORT of a hardcoded local CSV path and external LIBNAME mydata were swapped for an inline pipe-delimited DATALINES step (14 synthetic survey rows, most fields carrying at least one missing value to exercise every imputation branch) and LIBNAME mydata pointed at WORK via %sysfunc(pathname(work)); all logic and variable names unchanged from the original draft."
+}

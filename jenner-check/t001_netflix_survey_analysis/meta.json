@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_netflix_survey_analysis",
+  "source_file": "Assignment (1) (1).sas",
+  "source_blob_sha": "cac65e5c60c21a5e5721e1bf856a3b377d137dbe",
+  "source_commit": "d468a58ac22fb96e0ad44901854b77524058f049",
+  "notes": "Full Netflix Malaysian customer-survey analysis: import, drop cols, missing-value imputation, PROC FREQ chisq x2, PROC SQL x3, PROC TTEST x2. Original PROC IMPORT of a hardcoded local CSV path and external LIBNAME mydata were swapped for an inline pipe-delimited DATALINES step (20 synthetic survey rows, same columns/category labels/imputation targets as the original) and LIBNAME mydata pointed at WORK via %sysfunc(pathname(work)); all PROC logic and variable names are unchanged from the original assignment."
+}
